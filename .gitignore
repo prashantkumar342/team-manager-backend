@@ -6,8 +6,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # ================== Environment ==================
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -28,7 +26,6 @@ logs/
 Thumbs.db
 
 # ================== IDE / Editor ==================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -48,3 +45,4 @@ Thumbs.db
 # ================== Misc ==================
 .cache/
 .temp/
+config.bat

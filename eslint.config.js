@@ -3,7 +3,6 @@ import tseslint from '@typescript-eslint/eslint-plugin';
 import parser from '@typescript-eslint/parser';
 import globals from 'globals';
 import unusedImports from 'eslint-plugin-unused-imports';
-
 export default [
   js.configs.recommended,
   {
